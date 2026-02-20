@@ -1,0 +1,16 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build tests
+        run: g++ -std=c++17 -O2 -Wall -Wextra -Werror -o tests/test_protocol tests/test_protocol.cpp
+      - name: Run tests
+        run: ./tests/test_protocol
