@@ -1,5 +1,7 @@
 /.esphome/
 /.venv/
+/.platformio/
+/.uv-cache/
 /secrets.yaml
 /tests/test_protocol
 __pycache__/

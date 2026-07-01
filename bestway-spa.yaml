@@ -39,10 +39,10 @@ external_components:
 bestway_spa:
   cio_data_pin: GPIO7
   cio_clk_pin: GPIO6
-  cio_cs_pin: GPIO5
+  cio_cs_pin: GPIO18
   dsp_data_pin: GPIO10
   dsp_clk_pin: GPIO11
-  dsp_cs_pin: GPIO12
+  dsp_cs_pin: GPIO19
 
   climate:
     name: "Hot Tub"
